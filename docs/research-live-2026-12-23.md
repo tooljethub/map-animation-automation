@@ -1,0 +1,9 @@
+# Live Research — 2026-12-23
+
+Sources actually read this date (search results; subscriber/view figures are as those pages stated, not independently audited):
+- Framitor, How to Start a Geography YouTube Channel (updated 12 Dec 2026): formats that work = question explainers, country profiles, geopolitics, history on a map, physical geography, map oddities; one clear question per video; faceless works when map is presenter; channels named incl. RealLifeLore, Johnny Harris, Geography Now, Map Men, Atlas Pro, Geo History. https://framitor.site/blog/how-to-start-a-geography-youtube-channel
+- Framitor, Best History YouTube Channels (checked 15 Dec 2026): animated-map history incl. OverSimplified, Kings and Generals, Epic History, Historia Civilis, BazBattles; lesson = one format/look kept consistently, era-fitting pictures. https://framitor.site/blog/best-history-youtube-channels
+- ShortsFast geography/history format studies (Nov-Dec 2026): map stays as stable reference while date labels/symbols change; sourced footage when viewers must see the place itself — supports our source-media inset rule. https://shortsfast.com/blog/geography-youtube-channels-best-examples-by-format/
+- YouTube upload/AI-disclosure guidance summaries read 2026-12-23: answer made-for-kids + altered/synthetic on every upload; disclose realistic AI/altered real person/place/event and AI music; label alone does not decide monetisation, inauthentic/reused content does. https://blog.adaptivemarketers.com/youtube-upload-settings-checklist.html and https://faceless3d.com/guides/does-youtube-monetize-ai-videos
+
+Patterns adopted (own words): one question per video; map as presenter; stable map + changing labels/routes; source picture/clip inset when a thing is mentioned; consistent format/look; payoff + closing question; unique thumbnail/title per video. Nothing copied.

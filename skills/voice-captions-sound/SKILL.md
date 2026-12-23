@@ -1,0 +1,23 @@
+---
+name: voice-captions-sound
+description: Voice, Captions and Sound for Map Animation Automation. Natural voice, English captions word-timed, licensed music/SFX only, loudness check, captions above bottom control zone, no silent video.
+---
+
+# Voice, Captions and Sound
+
+## When to run
+Only when the current step needs this role. The orchestrator routes; do not run all skills at once unless the owner asks for full power.
+
+## Inputs
+Topic/niche, prior artifacts (research, script, storyboard, media log), `AI-RULES.md`.
+
+## Method
+Natural voice, English captions word-timed, licensed music/SFX only, loudness check, captions above bottom control zone, no silent video.
+
+## Strict checks
+- Source-media-in-map rule obeyed for every mention, with credit.
+- Facts/numbers consistent; licences logged; no copied competitor material.
+- Output artifact named, dated and handed to the next agent; blockers reported plainly.
+
+## Output
+A concrete artifact (file/report/checklist) plus done/owed/blocked note for the orchestrator.

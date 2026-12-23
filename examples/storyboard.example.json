@@ -1,0 +1,120 @@
+{
+  "title": "Why Arctic Terns Fly 70,000 km Every Year",
+  "niche": "animal migration",
+  "language": "en",
+  "format": "vertical",
+  "description": "Follow the Arctic tern migration on an animated map, with source pictures of the bird and places mentioned.",
+  "tags": [
+    "arctic tern migration",
+    "bird migration map",
+    "animated map",
+    "animal migration"
+  ],
+  "hashtags": [
+    "#BirdMigration",
+    "#AnimatedMap"
+  ],
+  "thumbnail_text": "70,000 KM FLIGHT!",
+  "pinned_comment": "Which migration should we map next?",
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0,
+      "duration": 6,
+      "narration": "This small Arctic tern flies about 70,000 kilometres every year.",
+      "map": {
+        "label": "Arctic breeding grounds",
+        "x": 50,
+        "y": 18
+      },
+      "route": [
+        [
+          50,
+          18
+        ],
+        [
+          46,
+          38
+        ]
+      ],
+      "mentions": [
+        {
+          "name": "Arctic tern",
+          "source_media": {
+            "type": "picture",
+            "src": "",
+            "credit": "Licensed source picture required \u2014 see media log",
+            "licence": "TBD-licensed",
+            "source_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6,
+      "duration": 6,
+      "narration": "It crosses the Atlantic Ocean, following food and daylight.",
+      "map": {
+        "label": "Atlantic Ocean",
+        "x": 46,
+        "y": 52
+      },
+      "route": [
+        [
+          46,
+          38
+        ],
+        [
+          48,
+          66
+        ]
+      ],
+      "mentions": [
+        {
+          "name": "Atlantic Ocean",
+          "source_media": {
+            "type": "clip",
+            "src": "",
+            "credit": "Licensed source clip required \u2014 see media log",
+            "licence": "TBD-licensed",
+            "source_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 12,
+      "duration": 6,
+      "narration": "Months later it reaches Antarctica, chasing a second summer.",
+      "map": {
+        "label": "Antarctica",
+        "x": 50,
+        "y": 88
+      },
+      "route": [
+        [
+          48,
+          66
+        ],
+        [
+          50,
+          88
+        ]
+      ],
+      "mentions": [
+        {
+          "name": "Antarctica",
+          "source_media": {
+            "type": "picture",
+            "src": "",
+            "credit": "Licensed source picture required \u2014 see media log",
+            "licence": "TBD-licensed",
+            "source_url": ""
+          }
+        }
+      ]
+    }
+  ]
+}
