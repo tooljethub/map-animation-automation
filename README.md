@@ -29,7 +29,7 @@ python3 -m pytest tests -q   # or: python3 tests/test_generate_demo.py
 
 ## Agents and skills
 
-**13 agents total: 1 orchestrator + 12 specialist subagents. 12 skills** in [`skills/`](skills/). Only the role needed for the current step runs; ask for the full-power menu to see every capability. Roster: [docs/agents-and-subagents.md](docs/agents-and-subagents.md).
+**13 agents total: 1 orchestrator + 12 specialist subagents. 13 skills** in [`skills/`](skills/). Only the role needed for the current step runs; ask for the full-power menu to see every capability. Roster: [docs/agents-and-subagents.md](docs/agents-and-subagents.md).
 
 ## Works with which AIs?
 
@@ -48,3 +48,9 @@ Muse, ChatGPT / Codex, Claude / Claude Code, Gemini / Gemini CLI, Antigravity, C
 ## Licence
 
 MIT for this repository's own code and docs ([LICENSE](LICENSE)). Third-party media, map data and music keep their own licences — see [docs/licences-and-credits.md](docs/licences-and-credits.md).
+
+## Video tools stack (13 tools)
+
+Blender MCP, RemBG, EffectCraft, TasteSkill, Hallmark, Real-ESRGAN, FFmpeg, PyCaps, GL Transitions, Depth-Anything, PySceneDetect, MoneyPrinterTurbo and Animated Map — verified sources, licences, pipeline roles and honest install status: [docs/video-tools-stack.md](docs/video-tools-stack.md). Only the tool needed for the current step runs.
+
+**Which AI video tools does it use?** FFmpeg and PySceneDetect run locally today; Blender MCP server is installed (Blender app still required); heavy GPU tools (Real-ESRGAN, Depth-Anything) and alpha tools (PyCaps, EffectCraft) are documented with pinned per-job install routes, not blindly downloaded.

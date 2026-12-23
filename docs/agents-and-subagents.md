@@ -1,6 +1,6 @@
 # Agents and Subagents — Exact Roster
 
-**13 agents total: 1 orchestrator + 12 specialist subagents. 12 skills.**
+**13 agents total: 1 orchestrator + 12 specialist subagents. 13 skills.**
 Only the needed role runs at a time. One writer on shared files. Handoff = named artifact + done/owed/blocked.
 
 | # | Agent | Role |
@@ -37,4 +37,4 @@ Only the needed role runs at a time. One writer on shared files. Handoff = named
 
 ## Flow and approval gates
 Research -> niche/topic (owner approves topic) -> fact-check/source media -> script -> storyboard/camera -> source-media inset -> coding animation/render -> voice/captions/sound -> thumbnail/metadata -> QA/policy/licence (BLOCK gate) -> demo (owner approval) -> final -> YouTube setup/upload checklist (owner signs in/publishes) -> report.
-Full-power option: owner asks "full power" -> orchestrator shows all 13 agents/12 skills menu -> owner picks one role or full pipeline.
+Full-power option: owner asks "full power" -> orchestrator shows all 13 agents/13 skills menu -> owner picks one role or full pipeline.

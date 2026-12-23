@@ -1,7 +1,8 @@
 # Map Animation Automation
-> Open-source AI-agent system for original animated map videos (geography, history, animal/bird migration, human journeys) with strict licensed source-media insets on the map, 13 agents, 12 skills, coding-animation route for non-video AIs, and YouTube niche setup checklists.
+> Open-source AI-agent system for original animated map videos (geography, history, animal/bird migration, human journeys) with strict licensed source-media insets on the map, 13 agents, 13 skills, coding-animation route for non-video AIs, and YouTube niche setup checklists.
 - README: capabilities, quick start, FAQ
 - AI-RULES.md: strict rules for every AI
-- docs/agents-and-subagents.md: 1 orchestrator + 12 specialists, 12 skills
+- docs/agents-and-subagents.md: 1 orchestrator + 12 specialists, 13 skills
 - docs/source-media-in-map-rule.md: every mention shows source picture/clip on map
 - engine/generate_demo.py: storyboard JSON -> animated HTML map + metadata file
+- docs/video-tools-stack.md: 13-tool video stack (Blender MCP, RemBG, EffectCraft, TasteSkill, Hallmark, Real-ESRGAN, FFmpeg, PyCaps, GL Transitions, Depth-Anything, PySceneDetect, MoneyPrinterTurbo, Animated Map) with licences and install status
