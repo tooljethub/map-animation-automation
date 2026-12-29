@@ -33,3 +33,23 @@ Only use models/assets whose licence allows it, with credit where required
   and the bottom strip dark as per the locked video rules.
 - Credit every third-party model/texture/HDRI per its licence in the
   description and in `docs/licences-and-credits.md`.
+
+## Ten-word movie-look order (added 2026-12-29, Ultra-skills reel checked)
+
+Same lesson, wider list, applied one upgrade at a time in this order:
+
+1. **Noise displacement** — smooth blocks break into rough natural surfaces.
+2. **Procedural modeling** — generated detail (walls, windows, railings, lamp)
+   instead of plain boxes.
+3. **Instanced foliage** — grass/trees spread in varied sizes, cheap to render.
+4. **PBR materials** — real paint/metal/glass response to light.
+5. **Shadow mapping** — long directional shadows that ground the scene.
+6. **Water shader** — moving water with foam at edges, not flat blue.
+7. **Volumetric light** — visible sunbeams through mist.
+8. **Emissive** — glowing sources (lamp, windows) that light their surroundings.
+9. **Particle systems** — spray, dust, fireflies, rain.
+10. **Bloom + colour grading** — final film pass.
+
+Rule stays: name the exact upgrade, add one at a time, compare, keep only
+what visibly helps. Do not comment keyword bait or install third-party
+skills blindly; implement in our own engine.
