@@ -53,3 +53,12 @@ Same lesson, wider list, applied one upgrade at a time in this order:
 Rule stays: name the exact upgrade, add one at a time, compare, keep only
 what visibly helps. Do not comment keyword bait or install third-party
 skills blindly; implement in our own engine.
+
+## Twelve game-dev terms (added 2026-12-30, Techzminister reel checked)
+
+Same principle in game/sports scenes — name the technique, not "realistic":
+grass instancing, anisotropic shading, contact shadows, motion matching,
+foot locking, inverse kinematics, motion warping, impulse physics,
+Magnus effect (ball curve), predictive goalkeeping, cloth simulation,
+broadcast camera. Use where a scene has characters, physics or sport;
+add one at a time and compare.
