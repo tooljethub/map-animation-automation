@@ -1,5 +1,19 @@
 # Map Animation Automation — AI Map Video Generator, Animated Geography, History and Animal Migration Videos
 
+> **One line:** Turn a storyboard JSON into an animated map video page with licensed source-media insets, titles, tags and description — free and open source.
+
+## Quickstart (one command)
+
+```bash
+git clone https://github.com/tooljethub/map-animation-automation.git
+```
+
+Then open the folder in your AI coding assistant and point it at `AGENTS.md`; run the demo generator in `examples/` to see a storyboard become an animated HTML map.
+
+## Demo
+
+See the runnable examples in [`examples/`](examples/) — storyboard JSON in, animated map page out.
+
 **Map Animation Automation** is an open-source AI-agent system for making original animated map videos: geography explainers, history on a map, animal and bird migration, human journeys and general-knowledge map stories. It works with AI coding assistants through plain Markdown rules and skills, and includes a runnable demo generator that turns a storyboard JSON into an animated HTML map page with source-media insets plus a ready title, tags and description file.
 
 > Honest scope: this repository gives any AI the rules, skills, agent roster, storyboard format, coding-animation route and YouTube setup checklists. It does not itself host a video-generation model, guarantee views, ranking, monetisation or income, or replace the channel owner's YouTube login and final approval.
