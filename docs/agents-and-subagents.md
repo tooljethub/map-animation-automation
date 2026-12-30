@@ -38,3 +38,18 @@ Only the needed role runs at a time. One writer on shared files. Handoff = named
 ## Flow and approval gates
 Research -> niche/topic (owner approves topic) -> fact-check/source media -> script -> storyboard/camera -> source-media inset -> coding animation/render -> voice/captions/sound -> thumbnail/metadata -> QA/policy/licence (BLOCK gate) -> demo (owner approval) -> final -> YouTube setup/upload checklist (owner signs in/publishes) -> report.
 Full-power option: owner asks "full power" -> orchestrator shows all 13 agents/13 skills menu -> owner picks one role or full pipeline.
+
+## YouTube agent additions (2026-12-30)
+
+| Agent | Role | Skill |
+|---|---|---|
+| Script and Hooks Agent | Original script, five scored hooks from 21 formulas | `yt-script-hooks` |
+| Title/Thumbnail Pairing Agent | Title+thumbnail linted as one pairing | `yt-title-thumbnail` |
+| Edit Decision Agent | Transcript to timecoded edit decision list | `yt-edit-decision-list` |
+| Comment Analysis Agent | Comment triage, reply drafts only, never auto-post | `yt-comment-analysis` |
+| Weekly Calendar Agent | Sustainable 7-day plan | `yt-weekly-calendar` |
+| Own-Clips Agent | Shorts from our own longs; permission proof for any third-party footage | `yt-own-clips` |
+| Virality Pattern Agent | Niche patterns vs channel median, original scripts only | `yt-virality-pattern` |
+| Idea Research Agent | Scored topic bank, duplicate-checked | `yt-idea-research` |
+| Description/Tags SEO Agent | Description, chapters, tags, pinned comment | `yt-description-tags-seo` |
+| Flop Doctor Agent | Diagnose underperforming video, one fix, dated retest | `yt-flop-doctor` |

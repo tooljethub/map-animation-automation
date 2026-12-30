@@ -1,19 +1,5 @@
 # Map Animation Automation — AI Map Video Generator, Animated Geography, History and Animal Migration Videos
 
-> **One line:** Turn a storyboard JSON into an animated map video page with licensed source-media insets, titles, tags and description — free and open source.
-
-## Quickstart (one command)
-
-```bash
-git clone https://github.com/tooljethub/map-animation-automation.git
-```
-
-Then open the folder in your AI coding assistant and point it at `AGENTS.md`; run the demo generator in `examples/` to see a storyboard become an animated HTML map.
-
-## Demo
-
-See the runnable examples in [`examples/`](examples/) — storyboard JSON in, animated map page out.
-
 **Map Animation Automation** is an open-source AI-agent system for making original animated map videos: geography explainers, history on a map, animal and bird migration, human journeys and general-knowledge map stories. It works with AI coding assistants through plain Markdown rules and skills, and includes a runnable demo generator that turns a storyboard JSON into an animated HTML map page with source-media insets plus a ready title, tags and description file.
 
 > Honest scope: this repository gives any AI the rules, skills, agent roster, storyboard format, coding-animation route and YouTube setup checklists. It does not itself host a video-generation model, guarantee views, ranking, monetisation or income, or replace the channel owner's YouTube login and final approval.
@@ -43,7 +29,7 @@ python3 -m pytest tests -q   # or: python3 tests/test_generate_demo.py
 
 ## Agents and skills
 
-**13 agents total: 1 orchestrator + 12 specialist subagents. 13 skills** in [`skills/`](skills/). Only the role needed for the current step runs; ask for the full-power menu to see every capability. Roster: [docs/agents-and-subagents.md](docs/agents-and-subagents.md).
+**13 core agents (1 orchestrator + 12 specialists) plus 10 YouTube specialist roles. 23 skills** in [`skills/`](skills/). Only the role needed for the current step runs; ask for the full-power menu to see every capability. Roster: [docs/agents-and-subagents.md](docs/agents-and-subagents.md).
 
 ## Works with which AIs?
 
