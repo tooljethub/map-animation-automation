@@ -1,5 +1,13 @@
 # Map Animation Automation — AI Map Video Generator, Animated Geography, History and Animal Migration Videos
 
+![Demo](assets/demo.svg)
+
+**Try it in 60 seconds:** python3 engine/generate_demo.py examples/storyboard.example.json --out out/demo
+
+**Who is this for:** anyone who wants a free, practical tool. **What you get:** ready files, worked examples and clear steps. **What it does NOT do:** it does not guarantee ranking, views or income.
+
+**FAQ:** Free? Yes. Sign-up? No. Licence? See LICENSE in this repo.
+
 **Map Animation Automation** is an open-source AI-agent system for making original animated map videos: geography explainers, history on a map, animal and bird migration, human journeys and general-knowledge map stories. It works with AI coding assistants through plain Markdown rules and skills, and includes a runnable demo generator that turns a storyboard JSON into an animated HTML map page with source-media insets plus a ready title, tags and description file.
 
 > Honest scope: this repository gives any AI the rules, skills, agent roster, storyboard format, coding-animation route and YouTube setup checklists. It does not itself host a video-generation model, guarantee views, ranking, monetisation or income, or replace the channel owner's YouTube login and final approval.
