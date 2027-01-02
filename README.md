@@ -62,3 +62,24 @@ MIT for this repository's own code and docs ([LICENSE](LICENSE)). Third-party me
 Blender MCP, RemBG, EffectCraft, TasteSkill, Hallmark, Real-ESRGAN, FFmpeg, PyCaps, GL Transitions, Depth-Anything, PySceneDetect, MoneyPrinterTurbo and Animated Map — verified sources, licences, pipeline roles and honest install status: [docs/video-tools-stack.md](docs/video-tools-stack.md). Only the tool needed for the current step runs.
 
 **Which AI video tools does it use?** FFmpeg and PySceneDetect run locally today; Blender MCP server is installed (Blender app still required); heavy GPU tools (Real-ESRGAN, Depth-Anything) and alpha tools (PyCaps, EffectCraft) are documented with pinned per-job install routes, not blindly downloaded.
+
+## All guides
+
+- [Install guide](INSTALL.md) — clone/copy route for every AI, honest one-click note.
+- [Details page](DETAILS.md) — features, counts, example and FAQ.
+- [Agents and subagents](docs/agents-and-subagents.md)
+- [All-AI compatibility](docs/all-ai-compatibility.md)
+- [Architecture](docs/architecture.md)
+- [Cinematic 3D scene — seven terms](docs/cinematic-3d-scene-seven-terms-2026-12-29.md)
+- [Licences and credits](docs/licences-and-credits.md)
+- [Live research and popular videos](docs/live-research-and-popular-videos.md)
+- [Non-video AI coding route](docs/non-video-ai-coding-route.md)
+- [Research notes (2026-12-23)](docs/research-live-2026-12-23.md)
+- [SEO/AEO/GEO for this repository](docs/seo-aeo-geo.md)
+- [Source media in map rule](docs/source-media-in-map-rule.md)
+- [Video tools stack (13 tools)](docs/video-tools-stack.md)
+- [What-if 3D Shorts skill](docs/what-if-3d-shorts-skill-2026-12-30.md)
+- [YouTube agent skills](docs/youtube-agent-skills-2026-12-30.md)
+- [YouTube channel setup and settings](docs/youtube-channel-setup-settings.md)
+
+Free by [ToolJet Hub](https://tooljethub.com) — 205+ free calculators and practical tools.
